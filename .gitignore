@@ -1,0 +1,30 @@
+# Gizli ayarlar
+.env
+.env.*
+!.env.example
+
+# Model ağırlıkları
+*.pt
+*.pth
+
+# Hasta görüntüleri ve çıktılar
+runs/
+uploads/
+dataset*/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+instance/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
